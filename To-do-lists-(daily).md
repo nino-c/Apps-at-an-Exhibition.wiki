@@ -1,0 +1,28 @@
+# Feb. 2, 2016 #
+
+## seed display / editor ##
+
+seed display for polynomial landscape
+- incorporate latex (compile on server with sympy)
+- 3 seeds:
+  - display:
+    - full function in latex/mathjax
+    - projection matrix in latex/mathjax
+    - target color (only splotch, no number)
+    - (edit icon or cog beneath)
+  - editor:
+    - small modal window
+    - 1 field for each coefficient (use sympy to compute the list of coeffecient combinations
+
+_(seed editor edits the ACTUAL seeds from the JSON -- an app may choose to display something on the "fancy screen", meaning it is always present.  Everything else, accessible only by cog)_
+
+
+------------
+
+ordered tasks:
+("before I can do __ , I need to do ___") ::repeat
+
+- investigate sympy vs. sage for latex generation
+- add server-side hooks for math. processing
+- map between js, sympy, and math. function syntax
+- latex/mathjax on screen 
