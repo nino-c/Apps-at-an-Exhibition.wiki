@@ -7,6 +7,7 @@ Welcome to the plerpingsystem wiki!
 
 - python 2.7
 - django 1.9
+- postgresql 9.2
 - heroku
 - sympy
 - underscore.js
