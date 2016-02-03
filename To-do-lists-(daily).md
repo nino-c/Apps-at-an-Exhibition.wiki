@@ -26,3 +26,16 @@ ordered tasks:
 - add server-side hooks for math. processing
 - map between js, sympy, and math. function syntax
 - latex/mathjax on screen 
+
+# Feb. 1, 2016 #
+to learn:
+- SASS or SCSS
+  - [LESS chosen and implemented]
+
+to do on plerp tonight:
+- function in 1 var, 1 param
+  - add string inputs to seed-editor
+	(most of work tonight on seeds)
+- modularize paperscript code-groups (cartesian plane setup, for example) into includable-by-user modules
+
+
