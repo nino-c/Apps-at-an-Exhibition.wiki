@@ -7,6 +7,7 @@ Welcome to the plerpingsystem wiki!
 
 - python 2.7
 - django 1.9
+- heroku
 - sympy
 - underscore.js
 - backbone.js
