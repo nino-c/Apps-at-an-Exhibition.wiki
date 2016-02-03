@@ -1,7 +1,7 @@
 Welcome to the plerpingsystem wiki!
 
 # Apps at an Exhibition #
-### [a plerp.org production ###
+### [a plerp.org production] ###
 
 ## Stack ##
 
