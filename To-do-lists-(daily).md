@@ -1,3 +1,10 @@
+# Feb. 3, 2016 #
+
+to research:
+- CSRF tokens (or lack of them) in AJAX requests with rest_framework
+  - snapshot feature has a successful ajax POST (but obvious security hole to fix later)
+    - so why new `symbolic_math/latex` function returning 403?
+
 # Feb. 2, 2016 #
 
 ## seed display / editor ##
