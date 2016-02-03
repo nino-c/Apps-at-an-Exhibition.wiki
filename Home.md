@@ -1,5 +1,20 @@
 Welcome to the plerpingsystem wiki!
 
+# Apps at an Exhibition #
+### [a plerp.org production ###
+
+## Stack ##
+
+- python 2.7
+- django 1.9
+- sympy
+- underscore.js
+- backbone.js
+- paper.js
+- numeric.js
+
+--------------------
+
 Newest feature, symbolic_math module added -- hook to sympy backend.
 Automatic parsing and translation from loose input syntax (Wolfram-alpha style) to latex and javascript code!
 
