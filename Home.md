@@ -1,5 +1,8 @@
 Welcome to the plerpingsystem wiki!
 
+Newest feature, symbolic_math module added -- hook to sympy backend.
+Automatic parsing and translation from loose input syntax (Wolfram-alpha style) to latex and javascript code!
+
 **(plsys)ninopq@zippleshnip:~/plsys/src/symbolic_math$** python tests.py "(3xy cos 2x)/(3 sin(7y))"
 
 
