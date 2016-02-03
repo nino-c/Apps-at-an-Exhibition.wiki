@@ -5,6 +5,7 @@ to research:
   - snapshot feature has a successful ajax POST (but obvious security hole to fix later)
     - so why new `symbolic_math/latex` function returning 403?
 
+to do:
 - layout of main apps page
 - correct automatic symbol slicing error on symbolic_math latex function
 
