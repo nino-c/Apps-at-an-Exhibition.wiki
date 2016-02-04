@@ -6,8 +6,9 @@ to research:
     - so why new `symbolic_math/latex` function returning 403?
 
 to do:
-- layout of main apps page
+- [x] layout of main apps page
 - correct automatic symbol slicing error on symbolic_math latex function
+- [x] add special handling for three.js scripts, different snapshot function for WebGL, etc.
 
 # Feb. 2, 2016 #
 
