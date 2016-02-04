@@ -20,4 +20,4 @@ Welcome to the plerpingsystem wiki!
 Newest feature, symbolic_math module added -- hook to sympy backend.
 Automatic parsing and translation from loose input syntax (Wolfram-alpha style) to latex and javascript code!
 
-![Alt text](src/static/site/img/screenshots/10.png "symbolic expression parsing!")
+![Alt text](/src/static/site/img/screenshots/10.png "symbolic expression parsing!")
