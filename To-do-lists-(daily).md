@@ -15,7 +15,7 @@ to do:
 ## seed display / editor ##
 
 seed display for polynomial landscape
-- incorporate latex (compile on server with sympy)
+- [x] incorporate latex (compile on server with sympy)
 - 3 seeds:
   - display:
     - full function in latex/mathjax
@@ -34,19 +34,19 @@ _(seed editor edits the ACTUAL seeds from the JSON -- an app may choose to displ
 ordered tasks:
 ("before I can do __ , I need to do ___") ::repeat
 
-- investigate sympy vs. sage for latex generation
-- add server-side hooks for math. processing
-- map between js, sympy, and math. function syntax
-- latex/mathjax on screen 
+- [x] investigate **sympy [chosen]** vs. sage for latex generation
+- [x] add server-side hooks for math. processing (`symbolic_math` module)
+- [x] map between js, sympy, and math. function syntax
+- [x] latex/mathjax on screen 
 
 # Feb. 1, 2016 #
 to learn:
 - SASS or SCSS
-  - [LESS chosen and implemented]
+  - [x] [LESS chosen and implemented]
 
 to do on plerp tonight:
 - function in 1 var, 1 param
-  - add string inputs to seed-editor
+  - [x] add string inputs to seed-editor
 	(most of work tonight on seeds)
 - modularize paperscript code-groups (cartesian plane setup, for example) into includable-by-user modules
 
