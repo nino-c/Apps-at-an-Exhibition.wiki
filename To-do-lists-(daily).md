@@ -1,3 +1,8 @@
+# Feb. 11, 2016 #
+- design UI with angular-material, html-component first
+- merge back existing angular app `plsysApp`
+
+
 # Feb. 3, 2016 #
 
 to research:
@@ -37,7 +42,7 @@ ordered tasks:
 - [x] investigate **sympy [chosen]** vs. sage for latex generation
 - [x] add server-side hooks for math. processing (`symbolic_math` module)
 - [x] map between js, sympy, and math. function syntax
-- [x] latex/mathjax on screen 
+- [x] latex/mathjax on screen
 
 # Feb. 1, 2016 #
 to learn:
@@ -49,5 +54,3 @@ to do on plerp tonight:
   - [x] add string inputs to seed-editor
 	(most of work tonight on seeds)
 - modularize paperscript code-groups (cartesian plane setup, for example) into includable-by-user modules
-
-
