@@ -1,6 +1,6 @@
 # Mar. 6, 2016 #
-- add "loading" indicator on:
-  - load instance
+- [x] add "loading" indicator on:
+  - [x] load instance
 - seed editor
   - fix 2-way binding
 - save-as-new-instance function
