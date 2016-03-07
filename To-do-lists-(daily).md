@@ -9,6 +9,10 @@
   - musicviz
     - assemble playlist
 
+## style ##
+- top bar
+  - transparent/not-transparent anim
+
 # Feb. 11, 2016 #
 - design UI with angular-material, html-component first
 - merge back existing angular app `plsysApp`
