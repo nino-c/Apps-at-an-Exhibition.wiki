@@ -1,3 +1,7 @@
+# Mar. 6, 2016 #
+- add "loading" indicator on:
+  - load instance
+
 # Feb. 11, 2016 #
 - design UI with angular-material, html-component first
 - merge back existing angular app `plsysApp`
