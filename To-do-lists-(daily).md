@@ -3,6 +3,11 @@
   - load instance
 - seed editor
   - fix 2-way binding
+- save-as-new-instance function
+- add apps:
+  - fractal trees
+  - musicviz
+    - assemble playlist
 
 # Feb. 11, 2016 #
 - design UI with angular-material, html-component first
