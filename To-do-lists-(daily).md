@@ -1,6 +1,8 @@
 # Mar. 6, 2016 #
 - add "loading" indicator on:
   - load instance
+- seed editor
+  - fix 2-way binding
 
 # Feb. 11, 2016 #
 - design UI with angular-material, html-component first
