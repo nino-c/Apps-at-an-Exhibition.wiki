@@ -2,7 +2,10 @@
 - [x] add "loading" indicator on:
   - [x] load instance
 - seed editor
-  - fix 2-way binding
+  - [x] fix 2-way binding
+    - _(fixed, but not as cleanly as I would have liked)_
+      - _(should have used component/directive -- perhaps the problem is the fact that the scope for this is within a call to `eval()`)_
+- instantiate function
 - save-as-new-instance function
 - add apps:
   - fractal trees
