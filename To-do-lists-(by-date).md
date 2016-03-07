@@ -6,7 +6,8 @@
     - _(fixed, but not as cleanly as I would have liked)_
       - _(should have used component/directive -- perhaps the problem is the fact that the scope for this is within a call to `eval()`)_
   - save-as-new-instance function
-- instantiate function
+
+- [x] instantiate function
 
 - add apps:
   - fractal trees
