@@ -1,7 +1,5 @@
 # Early March #
 
-- after take snapshot on load page, when navigate back -- bindings do not render in template!
-
 - [x] add "loading" indicator on:
   - [x] load instance
 - seed editor
@@ -12,6 +10,9 @@
 
 ## instance display page ##
 - on reload instance, canvas seems to be getting cleared, but variables from the `eval()`-ed scope need to be wiped.  (Why are elements of the previous instance rendering still showing) [easyfix: reload page -> :(]
+- after take snapshot on load page, when navigate back -- bindings do not render in template!
+- re-integrate previous work linking sympy backend to parse (mathematical -> javascript -> latex) expressions
+- add extra panel for "fancy" mathematical expression display
 
 - [x] instantiate function
 
