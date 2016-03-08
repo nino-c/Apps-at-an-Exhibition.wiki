@@ -1,4 +1,7 @@
-# Mar. 6, 2016 #
+# Early March #
+
+- after take snapshot on load page, when navigate back -- bindings do not render in template!
+
 - [x] add "loading" indicator on:
   - [x] load instance
 - seed editor
