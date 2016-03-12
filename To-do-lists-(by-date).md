@@ -1,12 +1,15 @@
 # Early March #
 
+- delete instance
+- save-as-new-instance function
+
 - [x] add "loading" indicator on:
   - [x] load instance
 - seed editor
   - [x] fix 2-way binding
     - _(fixed, but not as cleanly as I would have liked)_
       - _(should have used component/directive -- perhaps the problem is the fact that the scope for this is within a call to `eval()`)_
-  - save-as-new-instance function
+  
 
 ## instance display page ##
 - on reload instance, canvas seems to be getting cleared, but variables from the `eval()`-ed scope need to be wiped.  (Why are elements of the previous instance rendering still showing) [easyfix: reload page -> :(]
