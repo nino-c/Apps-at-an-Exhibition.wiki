@@ -1,4 +1,4 @@
 # Front-end #
 
-- codemirror does not show text until clicked
+- [x] codemirror does not show text until clicked
 - in instance display: upon change seed values, does not clear canvas fully before redraw
