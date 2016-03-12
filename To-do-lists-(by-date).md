@@ -2,6 +2,7 @@
 
 - delete instance
 - save-as-new-instance function
+- add catch for syntax error in seed structure
 
 - [x] add "loading" indicator on:
   - [x] load instance
