@@ -3,8 +3,9 @@
 - [x] delete instance
 - [x] save-as-new-instance function
 - [x] save-as-new-instance button should re-execute app IF seed changed
-- automatic screenshot each seed-change
+- [x] automatic screenshot each seed-change
 - add catch for syntax error in seed structure
+- upon edit seedStructure, append default to existing instances' seeds
 
 - [x] add "loading" indicator on:
   - [x] load instance
