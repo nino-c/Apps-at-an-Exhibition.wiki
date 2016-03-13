@@ -1,7 +1,7 @@
 # Early March #
 
 - delete instance
-- save-as-new-instance function
+- [x] save-as-new-instance function
 - add catch for syntax error in seed structure
 
 - [x] add "loading" indicator on:
