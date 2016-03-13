@@ -2,3 +2,4 @@
 
 - [x] codemirror does not show text until clicked
 - in instance display: upon change seed values, does not clear canvas fully before redraw
+  - 2-dim maze only?
