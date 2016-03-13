@@ -1,6 +1,6 @@
 # Early March #
 
-- delete instance
+- [x] delete instance
 - [x] save-as-new-instance function
 - save-as-new-instance button should re-execute app IF seed changed
 - automatic screenshot each seed-change
