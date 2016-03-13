@@ -5,7 +5,7 @@
 - [x] save-as-new-instance button should re-execute app IF seed changed
 - [x] automatic screenshot each seed-change
 
-- fix paper.js new-seed redraw bug
+- [x] fix paper.js new-seed redraw bug
 - add catch for syntax error in seed structure
 - upon edit seedStructure, append default to existing instances' seeds
 
