@@ -6,6 +6,11 @@
 - upon edit seedStructure, append default to existing instances' seeds
 - finish implementing "color" datatype in seed editor
 
+## style / templates ##
+- login/account right-end topbar
+- top bar
+  - transparent/not-transparent anim
+
 - [x] delete instance
 - [x] save-as-new-instance function
 - [x] save-as-new-instance button should re-execute app IF seed changed
@@ -35,9 +40,7 @@
   - musicviz
     - assemble playlist
 
-## style ##
-- top bar
-  - transparent/not-transparent anim
+
 
 # Feb. 11, 2016 #
 - design UI with angular-material, html-component first
