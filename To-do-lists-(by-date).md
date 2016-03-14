@@ -1,5 +1,9 @@
 # Early March #
 
+- re-integrate previous work linking sympy backend to parse (mathematical -> javascript -> latex) expressions
+- add extra panel for "fancy" mathematical expression display
+- upon edit seedStructure, append default to existing instances' seeds
+
 - [x] delete instance
 - [x] save-as-new-instance function
 - [x] save-as-new-instance button should re-execute app IF seed changed
@@ -7,7 +11,6 @@
 
 - [x] fix paper.js new-seed redraw bug
 - [x] add catch for syntax error in seed structure
-- upon edit seedStructure, append default to existing instances' seeds
 
 - [x] add "loading" indicator on:
   - [x] load instance
@@ -19,9 +22,9 @@
 
 ## instance display page ##
 - on reload instance, canvas seems to be getting cleared, but variables from the `eval()`-ed scope need to be wiped.  (Why are elements of the previous instance rendering still showing) [easyfix: reload page -> :(]
+  
 - after take snapshot on load page, when navigate back -- bindings do not render in template!
-- re-integrate previous work linking sympy backend to parse (mathematical -> javascript -> latex) expressions
-- add extra panel for "fancy" mathematical expression display
+  - this one seems to be a fluke that may have been fixed by correcting something in `instance.js` ?? [to re-investigate]
 
 - [x] instantiate function
 
