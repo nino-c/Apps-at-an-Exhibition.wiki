@@ -1,8 +1,10 @@
 # Early March #
 
 - re-integrate previous work linking sympy backend to parse (mathematical -> javascript -> latex) expressions
+  - slight reconfiguring of seedStructure specs, add "math" datatype
 - add extra panel for "fancy" mathematical expression display
 - upon edit seedStructure, append default to existing instances' seeds
+- finish implementing "color" datatype in seed editor
 
 - [x] delete instance
 - [x] save-as-new-instance function
