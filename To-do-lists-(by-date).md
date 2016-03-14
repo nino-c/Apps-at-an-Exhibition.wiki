@@ -6,7 +6,7 @@
 - [x] automatic screenshot each seed-change
 
 - [x] fix paper.js new-seed redraw bug
-- add catch for syntax error in seed structure
+- [x] add catch for syntax error in seed structure
 - upon edit seedStructure, append default to existing instances' seeds
 
 - [x] add "loading" indicator on:
