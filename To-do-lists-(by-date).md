@@ -16,6 +16,7 @@
 - login/account right-end topbar
 - top bar
   - transparent/not-transparent anim
+- bottom bar covering seed-editor codemirror window
 
 - [x] delete instance
 - [x] save-as-new-instance function
