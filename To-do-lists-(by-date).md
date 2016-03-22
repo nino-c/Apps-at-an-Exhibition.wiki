@@ -1,5 +1,6 @@
 # Late March 2016 #
-- colorpicker input in seededitor
+- [x] colorpicker input in seededitor
+- resaving and re-running of app, (after seed-struct refactoring)
 
 # Early March #
 
