@@ -1,5 +1,5 @@
 # Late March 2016 #
-- colorpicker in seededitor
+- colorpicker input in seededitor
 
 # Early March #
 
