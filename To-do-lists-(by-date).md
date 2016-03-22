@@ -1,12 +1,15 @@
+# Late March 2016 #
+- colorpicker in seededitor
+
 # Early March #
 
 ## front-end ##
 
-- re-integrate previous work linking sympy backend to parse (mathematical -> javascript -> latex) expressions
+- [x] re-integrate previous work linking sympy backend to parse (mathematical -> javascript -> latex) expressions
   - slight reconfiguring of seedStructure specs, add "math" datatype
 - add extra panel for "fancy" mathematical expression display
-- upon edit seedStructure, append default to existing instances' seeds
-- finish implementing "color" datatype in seed editor
+- [x] upon edit seedStructure, append default to existing instances' seeds
+- [x] finish implementing "color" datatype in seed editor
 
 ## style / templates ##
 - login/account right-end topbar
