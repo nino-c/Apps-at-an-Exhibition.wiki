@@ -7,3 +7,4 @@
 # Symbolic math #
 
 - "sin(x)cos(y)" without space does not parse
+  - review sympy parser options
