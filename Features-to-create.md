@@ -5,6 +5,7 @@
   - cartesian product
   - draw axes
   - draw func in 1 var
+    - maybe each user should be able to save snippets and share, like Cart. prod. function
 
 ## Design ##
 
