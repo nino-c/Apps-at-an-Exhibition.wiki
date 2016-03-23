@@ -1,9 +1,9 @@
 # Late March 2016 #
 - [x] colorpicker input in seededitor
-- resaving and re-running of app, (after seed-struct refactoring)
+- [x] repair resaving and re-running of app, (after seed-struct refactoring)
 - finish implementing `start()` and `destroy()` interface for all apps
-  - remove event listeners
-  - delete vars?
+  - [x] remove event listeners
+  - [x] delete vars?
 
 # Early March #
 
@@ -14,6 +14,10 @@
 - add extra panel for "fancy" mathematical expression display
 - [x] upon edit seedStructure, append default to existing instances' seeds
 - [x] finish implementing "color" datatype in seed editor
+
+## specific apps ##
+### Maze-2d ###
+- multiple solvers still showing when many different instances are viewed back-to-back
 
 ## style / templates ##
 - login/account right-end topbar
