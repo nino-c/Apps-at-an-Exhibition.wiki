@@ -1,6 +1,9 @@
 # Late March 2016 #
 - [x] colorpicker input in seededitor
 - resaving and re-running of app, (after seed-struct refactoring)
+- finish implementing `start()` and `destroy()` interface for all apps
+  - remove event listeners
+  - delete vars?
 
 # Early March #
 
