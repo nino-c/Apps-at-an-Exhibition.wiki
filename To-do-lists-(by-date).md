@@ -5,6 +5,8 @@
   - [x] remove event listeners
   - [x] delete vars?
   - on Three.js, extra canvases must be removed
+- modularize functions in apps -- `SavedFunction`
+  - make sure it works with paper (outside inclusion has shown to be problematic in past)
 
 # Early March #
 
