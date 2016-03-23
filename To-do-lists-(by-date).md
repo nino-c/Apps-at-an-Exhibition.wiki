@@ -4,6 +4,7 @@
 - finish implementing `start()` and `destroy()` interface for all apps
   - [x] remove event listeners
   - [x] delete vars?
+  - on Three.js, extra canvases must be removed
 
 # Early March #
 
