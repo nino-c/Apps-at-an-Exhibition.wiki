@@ -8,6 +8,7 @@
 - eval coffeescript
 - modularize functions in apps -- `SavedFunction`
   - make sure it works with paper (outside inclusion has shown to be problematic in past)
+- app-editor: on load larger source, need loading spinner on codemirror textareas
 
 # Early March #
 
