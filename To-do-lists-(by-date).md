@@ -5,9 +5,10 @@
   - [x] remove event listeners
   - [x] delete vars?
   - on Three.js, extra canvases must be removed
-- eval coffeescript
+- [x] eval coffeescript
+- [x] modularize functions in apps -- `CodeModule`
 - modularize functions in apps -- `SavedFunction`
-  - make sure it works with paper (outside inclusion has shown to be problematic in past)
+  - [x] make sure it works with paper (outside inclusion has shown to be problematic in past)
 - app-editor: on load larger source, need loading spinner on codemirror textareas
 
 # Early March #
