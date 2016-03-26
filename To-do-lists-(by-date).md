@@ -16,7 +16,7 @@
 - [x] finish implementing `start()` and `destroy()` interface for all apps
   - [x] remove event listeners
   - [x] delete vars?
-  - on Three.js, extra canvases must be removed
+  - [x] on Three.js, extra canvases must be removed
 - [x] eval coffeescript
 - [x] modularize functions in apps -- `CodeModule`
 - modularize functions in apps -- `SavedFunction`
