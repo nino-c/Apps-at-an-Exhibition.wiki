@@ -5,6 +5,7 @@
 - add fork-app feature
   - track parent-app hierarchy
 - add hook for music viz through user-app editor
+- [x] add handlers to ensure canvas clear upon instance destroy
 - [x] make music stop upon app destroy
 
 ## mar 25 ##
