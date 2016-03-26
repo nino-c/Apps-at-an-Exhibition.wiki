@@ -4,9 +4,12 @@
 - make seed editor movable / transparent / collapsable
 - add fork-app feature
   - track parent-app hierarchy
+- add hook for music viz through user-app editor
+- make music stop upon app destroy
 
 ## mar 25 ##
 
+- [x] integrate audio analysis, music viz capability
 - [x] colorpicker input in seededitor
 - [x] repair resaving and re-running of app, (after seed-struct refactoring)
 - [x] finish implementing `start()` and `destroy()` interface for all apps
