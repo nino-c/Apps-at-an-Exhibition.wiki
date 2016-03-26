@@ -1,10 +1,10 @@
 # Features to create #
 
 ## Math-related ##
-- build set of base functions that are avail by default
-  - cartesian product
-  - draw axes
-  - draw func in 1 var
+- [x] build set of base functions that are avail by default
+  - [x] cartesian product
+  - [x] draw axes
+  - [x] draw func in 1 var
     - maybe each user should be able to save snippets and share, like Cart. prod. function
 
 ## Design ##
