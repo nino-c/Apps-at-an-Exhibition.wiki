@@ -5,7 +5,7 @@
 - add fork-app feature
   - track parent-app hierarchy
 - add hook for music viz through user-app editor
-- make music stop upon app destroy
+- [x] make music stop upon app destroy
 
 ## mar 25 ##
 
