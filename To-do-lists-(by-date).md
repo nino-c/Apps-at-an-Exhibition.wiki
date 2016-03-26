@@ -1,4 +1,12 @@
 # Late March 2016 #
+
+- add extra panel for featured mathematical expression display
+- make seed editor movable / transparent / collapsable
+- add fork-app feature
+  - track parent-app hierarchy
+
+## mar 25 ##
+
 - [x] colorpicker input in seededitor
 - [x] repair resaving and re-running of app, (after seed-struct refactoring)
 - [x] finish implementing `start()` and `destroy()` interface for all apps
@@ -16,9 +24,8 @@
 ## front-end ##
 
 - [x] re-integrate previous work linking sympy backend to parse (mathematical -> javascript -> latex) expressions
-  - slight reconfiguring of seedStructure specs, add "math" datatype
-- add extra panel for "fancy" mathematical expression display
-- make seed editor movable / transparent / collapsable
+  - [x] slight reconfiguring of seedStructure specs, add "math" datatype
+
 - [x] upon edit seedStructure, append default to existing instances' seeds
 - [x] finish implementing "color" datatype in seed editor
 
