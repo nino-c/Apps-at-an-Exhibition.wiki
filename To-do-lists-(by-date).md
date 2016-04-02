@@ -1,5 +1,11 @@
 # Early April 2016 #
+
+## fast-track for early deployment ##
 - [x] redesign main layout and flow (simplified)
+- remove multi-user elements (equivalent to user-not-logged-in)
+- add algebraeic symmetry subgroups app
+
+## other ##
 - add extra panel for featured mathematical expression display
 - make seed editor movable / transparent / collapsable
 - add fork-app feature
