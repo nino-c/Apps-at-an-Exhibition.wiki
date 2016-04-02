@@ -1,10 +1,14 @@
-# Late March 2016 #
-
+# Early April 2016 #
+- [x] redesign main layout and flow (simplified)
 - add extra panel for featured mathematical expression display
 - make seed editor movable / transparent / collapsable
 - add fork-app feature
   - track parent-app hierarchy
 - add hook for music viz through user-app editor
+
+# Late March 2016 #
+
+
 - [x] add handlers to ensure canvas clear upon instance destroy
 - [x] make music stop upon app destroy
 
