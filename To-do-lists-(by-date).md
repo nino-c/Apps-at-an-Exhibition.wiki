@@ -2,6 +2,7 @@
 
 ## fast-track for early deployment ##
 - [x] redesign main layout and flow (simplified)
+  - seed editor, bottombar, alt. canvas bugs in new layout
 - remove multi-user elements (equivalent to user-not-logged-in)
 - add algebraeic symmetry subgroups app
 
