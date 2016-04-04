@@ -4,12 +4,15 @@
 - [x] redesign main layout and flow (simplified)
   - [x] seed editor, bottombar bugs
   - [x] change seed editor into seeddisplay and mdDialog
-- multiple canvas / paper issue
-  - make one directive for both canvases
+- [x] multiple canvas / paper issue
+  - [x] make one directive for both canvases (did iframe instead)
 - instance-sets (automatization of snapshots and instance creation by varying 1 seed param through set of values)
+    - [x] user control
+    - function
   - snapshots
-  - instance creation
-- remove multi-user elements (equivalent to user-not-logged-in)
+- [x] rework instance creation
+- [x] remove multi-user elements (equivalent to user-not-logged-in)
+- check security in API
 - add algebraeic symmetry subgroups app
 - [x] fractal trees, add color2 on last iteration for creation of flowers as well as trees
 
