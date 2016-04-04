@@ -2,12 +2,16 @@
 
 ## fast-track for early deployment ##
 - [x] redesign main layout and flow (simplified)
-  - seed editor, bottombar, alt. canvas bugs in new layout
+  - [x] seed editor, bottombar bugs
+  - [x] change seed editor into seeddisplay and mdDialog
+- multiple canvas / paper issue
+  - make one directive for both canvases
+- instance-sets (automatization of snapshots and instance creation by varying 1 seed param through set of values)
+  - snapshots
+  - instance creation
 - remove multi-user elements (equivalent to user-not-logged-in)
 - add algebraeic symmetry subgroups app
-- implement instance-set (automatization of snapshots and instance creation by varying 1 seed param through set of values)
-  - test on fractal trees
-- fractal trees, add color2 on last iteration for creation of flowers as well as trees
+- [x] fractal trees, add color2 on last iteration for creation of flowers as well as trees
 
 ## other ##
 - add extra panel for featured mathematical expression display
