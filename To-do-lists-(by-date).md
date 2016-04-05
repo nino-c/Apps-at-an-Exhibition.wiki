@@ -13,12 +13,14 @@
 - [x] rework instance creation
 - [x] remove multi-user elements (equivalent to user-not-logged-in)
 - check security in API
+- add extra panel for featured mathematical expression display
 - add algebraeic symmetry subgroups app
 - [x] fractal trees, add color2 on last iteration for creation of flowers as well as trees
 
 ## other ##
-- add extra panel for featured mathematical expression display
+- enforce only one instance per seed vector
 - make seed editor movable / transparent / collapsable
+  - [x] well, smaller anyway
 - add fork-app feature
   - track parent-app hierarchy
 - add hook for music viz through user-app editor
