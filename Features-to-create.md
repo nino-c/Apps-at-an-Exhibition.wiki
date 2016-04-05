@@ -1,5 +1,7 @@
 # Features to create #
 
+- enforce only one instance per seed vector
+
 ## Math-related ##
 - [x] build set of base functions that are avail by default
   - [x] cartesian product
