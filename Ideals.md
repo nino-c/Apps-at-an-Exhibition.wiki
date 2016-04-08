@@ -1,4 +1,7 @@
-# Rules #
+# rules and recommendations #
+
+## userapps ##
+
 ### _(for mathematical-artistic purposes)_
 
 1. No use of `Math.random()`
