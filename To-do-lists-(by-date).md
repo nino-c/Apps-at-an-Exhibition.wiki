@@ -1,20 +1,24 @@
 # Early April 2016 #
 
 ## fast-track for early deployment ##
+
+### remaining 4-08 ###
+- instance-sets (automatization of snapshots and instance creation by varying 1 seed param through set of values)
+    - [x] user control
+    - function
+### other ###
 - [x] redesign main layout and flow (simplified)
   - [x] seed editor, bottombar bugs
   - [x] change seed editor into seeddisplay and mdDialog
 - [x] multiple canvas / paper issue
   - [x] make one directive for both canvases (did iframe instead)
-- instance-sets (automatization of snapshots and instance creation by varying 1 seed param through set of values)
-    - [x] user control
-    - function
+
   - snapshots
 - [x] rework instance creation
 - [x] remove multi-user elements (equivalent to user-not-logged-in)
 - check security in API
-- add extra panel for featured mathematical expression display
-- add algebraeic symmetry subgroups app
+- [x] add extra panel for featured mathematical expression display
+- [x] add algebraeic symmetry subgroups app
 - [x] fractal trees, add color2 on last iteration for creation of flowers as well as trees
 
 ## other ##
