@@ -6,6 +6,7 @@
 - instance-sets (automatization of snapshots and instance creation by varying 1 seed param through set of values)
     - [x] user control
     - function
+
 ### other ###
 - [x] redesign main layout and flow (simplified)
   - [x] seed editor, bottombar bugs
