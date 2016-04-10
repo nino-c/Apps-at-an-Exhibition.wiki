@@ -3,7 +3,7 @@
 ## fast-track for early deployment ##
 
 ### remaining 4-10 ###
-- order display of instances on app-detail page
+- [x] order display of instances on app-detail page
 - enforce 1 unique instance per seed-vector
 - move to infinite-scroll when sets are large
 
