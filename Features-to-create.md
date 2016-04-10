@@ -1,6 +1,11 @@
 # Features to create #
 
+## to improve auto-instance set finding ##
 - enforce only one instance per seed vector
+  - index by json?
+- one snapshot per vector-instance (for non-animated)
+- vary multiple params
+- vary color type
 
 ## Math-related ##
 - [x] build set of base functions that are avail by default
