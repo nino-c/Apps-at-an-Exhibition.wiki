@@ -5,7 +5,7 @@
 ### remaining 4-10 ###
 - order display of instances on app-detail page
 - enforce 1 unique instance per seed-vector
-- move to infinite load when sets are large
+- move to infinite-scroll when sets are large
 
 ### remaining 4-08 ###
 - instance-sets (automatization of snapshots and instance creation by varying 1 seed param through set of values)
