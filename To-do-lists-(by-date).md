@@ -2,13 +2,14 @@
 
 ## fast-track for early deployment ##
 
-### remaining 4-10 ###
-- [x] order display of instances on app-detail page
+### remaining 4-11 ###
+- [x] create seed->psqlcol transform for indexing by seed-vector
+- order display of instances on app-detail page
 - enforce 1 unique instance per seed-vector
 - move to infinite-scroll when sets are large
 
 ### remaining 4-08 ###
-- instance-sets (automatization of snapshots and instance creation by varying 1 seed param through set of values)
+- [x] instance-sets (automatization of snapshots and instance creation by varying 1 seed param through set of values)
     - [x] user control
     - [x] function
 
