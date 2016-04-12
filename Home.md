@@ -17,5 +17,6 @@
 - postgresql 9.4
 
 ### deployment ###
+- tornado
 - heroku
 - AWS EC2
