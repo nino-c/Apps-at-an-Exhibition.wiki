@@ -3,6 +3,8 @@
 ## !LSO ##
 
 ### remaining 4-12 ###
+- aws-serv:
+  - socketio bug
 - ensure seedvals always parsed and are consistent
 - seed-vector ordering
 - increment popularity upon view of `things`
