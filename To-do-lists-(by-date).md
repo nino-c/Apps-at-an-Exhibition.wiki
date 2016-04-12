@@ -1,6 +1,6 @@
 # Early April 2016 #
 
-## fast-track for early deployment ##
+## !LSO ##
 
 ### remaining 4-12 ###
 - ensure seedvals always parsed and are consistent
