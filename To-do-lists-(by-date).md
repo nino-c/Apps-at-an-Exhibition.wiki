@@ -12,7 +12,7 @@
 - [x] create seed->psqlcol transform for indexing by seed-vector
 - order display of instances on app-detail page
 - [x] enforce 1 unique instance per seed-vector
-- 
+
 
 
 ### remaining 4-08 ###
