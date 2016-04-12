@@ -26,7 +26,6 @@
   - [x] change seed editor into seeddisplay and mdDialog
 - [x] multiple canvas / paper issue
   - [x] make one directive for both canvases (did iframe instead)
-
   - snapshots
 - [x] rework instance creation
 - [x] remove multi-user elements (equivalent to user-not-logged-in)
