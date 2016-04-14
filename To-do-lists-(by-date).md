@@ -2,10 +2,10 @@
 
 ## !LSO ##
 
-### remaining 4-12 ###
-- aws-serv:
-  - socketio bug
-- ensure seedvals always parsed and are consistent
+### remaining 4-13 ###
+- [x] aws-serv:
+  - [x] socketio bug
+- [x] ensure seedvals always parsed and are consistent
 - seed-vector ordering
 - increment popularity upon view of `things`
 - loading of md-cards, show as the load
