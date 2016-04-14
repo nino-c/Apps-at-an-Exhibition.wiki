@@ -3,6 +3,8 @@
 ## !LSO ##
 
 ### remaining 4-13 ###
+- make login/signup template/navigation consistent
+- disable signup
 - [x] aws-serv:
   - [x] socketio bug
 - [x] ensure seedvals always parsed and are consistent
