@@ -5,6 +5,7 @@
 ### remaining 4-13 ###
 - make login/signup template/navigation consistent
 - disable signup
+- [x] change z-index of loader to make toolbar buttons clickable!
 - [x] aws-serv:
   - [x] socketio bug
 - [x] ensure seedvals always parsed and are consistent
