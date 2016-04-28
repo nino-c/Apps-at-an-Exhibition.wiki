@@ -3,19 +3,18 @@
 ## !LSO ##
 
 ### remaining 4-13 ###
-- make login/signup template/navigation consistent
-- disable signup
+- [x] make login/signup template/navigation consistent
+- [x] disable signup
 - [x] change z-index of loader to make toolbar buttons clickable!
 - [x] aws-serv:
   - [x] socketio bug
 - [x] ensure seedvals always parsed and are consistent
-- seed-vector ordering
-- increment popularity upon view of `things`
-- loading of md-cards, show as the load
-  - `move to infinite-scroll when sets are large` same thing?
-- iPhone vertical layout
+- [x] seed-vector ordering
+- [x] increment popularity upon view of `things`
+- infinite-scroll (lazy loading)
+- [x] iPhone vertical layout
 - [x] create seed->psqlcol transform for indexing by seed-vector
-- order display of instances on app-detail page
+- [x] order display of instances on app-detail page
 - [x] enforce 1 unique instance per seed-vector
 
 
