@@ -1,9 +1,10 @@
 # Features to create #
 
 ## to improve auto-instance set finding ##
-- enforce only one instance per seed vector
-  - index by json?
-- one snapshot per vector-instance (for non-animated)
+- [x] enforce only one instance per seed vector
+  - [x] index by json? [ended up using FK in postgres]
+- [x] one snapshot per vector-instance (for non-animated)
+- [x] vary one param
 - vary multiple params
 - vary color type
 
