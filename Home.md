@@ -8,7 +8,7 @@
 - paper.js
 - Three.js
 - Google material
-- math.js
+- sylvester.js
 
 ### backend ###
 - python 2.7
@@ -17,6 +17,7 @@
 - postgresql 9.4
 
 ### deployment ###
-- tornado
-- heroku
 - AWS EC2
+- gunicorn
+- nginx
+- heroku
