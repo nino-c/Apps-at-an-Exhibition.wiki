@@ -1,5 +1,6 @@
 # Late April 2016 #
 
+- verify vectorparams working on update and save
 - seedify bg-app
   - keep b&w
   - operator overloading
