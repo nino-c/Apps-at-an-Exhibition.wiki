@@ -1,3 +1,17 @@
+# Late April 2016 #
+
+- seedify bg-app
+  - keep b&w
+  - operator overloading
+    - solution 1: compile at runtime
+    - solution 2 (better for now?): convert all vec operations to sylvester
+- infinite-scroll (lazy loading)
+- sequences of thumbnail images, improve directive to always load integral multiple of #-per-row
+- play-through
+- main instance page
+  - mobile -> seed editor as popup only
+  - work in reactive sizing into userapps themselves?
+
 # Early April 2016 #
 
 ## !LSO ##
@@ -11,7 +25,6 @@
 - [x] ensure seedvals always parsed and are consistent
 - [x] seed-vector ordering
 - [x] increment popularity upon view of `things`
-- infinite-scroll (lazy loading)
 - [x] iPhone vertical layout
 - [x] create seed->psqlcol transform for indexing by seed-vector
 - [x] order display of instances on app-detail page
