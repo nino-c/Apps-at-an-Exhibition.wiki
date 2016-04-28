@@ -1,6 +1,7 @@
 # Late April 2016 #
 
 - verify vectorparams working on update and save
+- rethink (simplify) layout of front page to show bg-app more
 - seedify bg-app
   - keep b&w
   - operator overloading
