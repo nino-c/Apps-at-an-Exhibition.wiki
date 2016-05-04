@@ -1,3 +1,14 @@
+# new motto 4/4/16 #
+"You go there, and it just *does stuff."
+- from start, cycle apps in some given ordering
+  - 1 chosen by administrator for #1
+  - thereafter by popularity
+  - each app can specify amount of time until change
+    - add col in postgres
+- from the big-button, nav to listing of apps by most recent
+  - with search
+  - no more category-list page
+
 # rules and recommendations #
 
 ## userapps ##
