@@ -18,4 +18,4 @@
 
 ### _(for mathematical-artistic purposes)_
 
-1. No use of `Math.random()`
+1. No use of `Math.random()`.  All app instances resulting from a seed must be purely functional.
