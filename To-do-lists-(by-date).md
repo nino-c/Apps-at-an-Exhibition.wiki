@@ -1,10 +1,14 @@
 # Early May 2016 #
 
+- logged-in user: add ability to select specific snapshots to display in collections
+ 
+--------------------
 
 - main page design
   - simplify -- show bg-app more prominently
   - list top n apps, with more... list by name, show category only on lower level
   - sequences of thumbnail images, improve directive to always load integral multiple of #-per-row
+  - homogenize imagesets, add 1 largest per app
 
 completeness: 4/5
 
