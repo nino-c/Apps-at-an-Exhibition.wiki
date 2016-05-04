@@ -9,6 +9,7 @@
 - Three.js
 - Google material
 - sylvester.js
+- algebra.js
 
 ### backend ###
 - python 2.7
