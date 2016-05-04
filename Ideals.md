@@ -1,5 +1,8 @@
 # new motto 4/4/16 #
+
+## The auto-starter ##
 "You go there, and it just *does stuff."
+
 - from start, cycle apps in some given ordering
   - 1 chosen by administrator for #1
   - thereafter by popularity
