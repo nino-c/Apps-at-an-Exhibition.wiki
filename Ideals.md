@@ -1,6 +1,6 @@
 # new motto 4/4/16 #
 
-## The auto-starter ##
+## The code-switcher becomes an auto-starter ##
 "You go there, and it just *does stuff."
 
 - from start, cycle apps in some given ordering
