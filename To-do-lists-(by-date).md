@@ -5,9 +5,11 @@
 --------------------
 
 - main page design
-  - simplify -- show bg-app more prominently
+  - [x] simplify -- show bg-app more prominently
+  - app listing
   - list top n apps, with more... list by name, show category only on lower level
-  - sequences of thumbnail images, improve directive to always load integral multiple of #-per-row
+    - [x] sequences of thumbnail images, improve directive to always load integral multiple of #-per-row
+    - image plerper (add anim)
   - homogenize imagesets, add 1 largest per app
 
 completeness: 4/5
@@ -57,18 +59,18 @@ completeness: 0/5
 
 # Late April 2016 #
 
-- verify vectorparams working on update and save
-- rethink (simplify) layout of front page to show bg-app more
-- seedify bg-app
+- [x] verify vectorparams working on update and save
+- [x] rethink (simplify) layout of front page to show bg-app more
+- [x] seedify bg-app
   - keep b&w
   - operator overloading
     - solution 1: compile at runtime
     - solution 2 (better for now?): convert all vec operations to sylvester
 - infinite-scroll (lazy loading)
-- sequences of thumbnail images, improve directive to always load integral multiple of #-per-row
+- [x] sequences of thumbnail images, improve directive to always load integral multiple of #-per-row
 - play-through
 - main instance page
-  - mobile -> seed editor as popup only
+  - [x] mobile -> seed editor as popup only
   - work in reactive sizing into userapps themselves?
 
 # Early April 2016 #
